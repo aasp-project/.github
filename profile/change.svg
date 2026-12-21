@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200" role="img"><title>Todo before and after approval</title>
+ <rect width="840" height="200" rx="16" fill="#e0f4ed"/>
+ <g font-family="system-ui,sans-serif" fill="#112b2f">
+ <path d="M374 100H455m-15-15 15 15-15 15" fill="none" stroke="#08725b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(38 44)">
+ <rect x="0" y="5" width="106" height="108" rx="15" fill="white"/>
+ <path d="M0 36V20Q0 5 15 5H91Q106 5 106 20V36Z" fill="#41585c"/>
+ <path d="M25 2V16M81 2V16" stroke="#112b2f" stroke-width="7" stroke-linecap="round"/>
+ <text font-size="51" font-weight="700" x="53" y="91" text-anchor="middle">17</text>
+ <text font-size="33" font-weight="650" x="127" y="54">Pending</text>
+ <text font-size="28" x="127" y="91" fill="#41585c">December</text></g><g transform="translate(491 44)">
+ <rect x="0" y="5" width="106" height="108" rx="15" fill="white"/>
+ <path d="M0 36V20Q0 5 15 5H91Q106 5 106 20V36Z" fill="#006851"/>
+ <path d="M25 2V16M81 2V16" stroke="#112b2f" stroke-width="7" stroke-linecap="round"/>
+ <text font-size="51" font-weight="700" x="53" y="91" text-anchor="middle">18</text>
+ <text font-size="33" font-weight="650" x="127" y="54">Approved</text>
+ <text font-size="28" x="127" y="91" fill="#006851">December</text></g></g></svg>

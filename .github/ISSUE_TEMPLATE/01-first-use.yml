@@ -1,0 +1,49 @@
+name: "First run or documentation · 首次使用与文档"
+description: "Identify the step that blocked a clean setup."
+title: "[Setup] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public report. Use synthetic examples. Never post secrets, vulnerability details, conduct complaints or appeals. 公开反馈勿含机密、漏洞细节、行为投诉或申诉。"
+  - type: input
+    id: version
+    attributes:
+      label: "Component version · 组件版本"
+      description: "Release identifier, package version or short public commit"
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: "What were you trying to run? · 目标"
+      description: "Counter, host, Pulse or another example"
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: "Environment · 环境"
+      description: "OS, architecture, runtime and package manager versions, empty or existing cache"
+    validations:
+      required: true
+  - type: textarea
+    id: step
+    attributes:
+      label: "Last successful step and first obstacle · 最后成功步骤与首次卡点"
+      description: "Give a document heading and a sanitized command. Include the smallest error excerpt."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "Expected result and actual result · 期望与实际结果"
+      description: "Mention any workaround or help needed."
+    validations:
+      required: true
+  - type: checkboxes
+    id: sanitized
+    attributes:
+      label: Privacy check · 隐私检查
+      options:
+        - label: I removed credentials, login links, personal data and private content. 已移除凭据、登录链接、个人信息与私有内容。
+          required: true

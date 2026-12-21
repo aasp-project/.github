@@ -1,0 +1,42 @@
+name: "Application or host behavior · 应用或宿主行为"
+description: "Reproduce a difference between expected and visible state."
+title: "[Behavior] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public report. Use synthetic examples. Never post secrets, vulnerability details, conduct complaints or appeals. 公开反馈勿含机密、漏洞细节、行为投诉或申诉。"
+  - type: input
+    id: version
+    attributes:
+      label: "Component version · 组件版本"
+      description: "Release identifier, package version or short public commit"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "Application and host · 应用与宿主"
+      description: "Host and version, offline or live, number of views"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Synthetic starting state and steps · 初始状态与复现步骤"
+      description: "List the smallest actions in order. Indicate when the client disconnected or changed views."
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "Expected, observed and verified · 期望、观察和核对"
+      description: "What was requested? What did the app actually save? How did you check?"
+    validations:
+      required: true
+  - type: checkboxes
+    id: sanitized
+    attributes:
+      label: Privacy check · 隐私检查
+      options:
+        - label: I removed credentials, login links, personal data and private content. 已移除凭据、登录链接、个人信息与私有内容。
+          required: true
