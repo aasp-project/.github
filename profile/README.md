@@ -3,40 +3,41 @@
   <img src="brand/aasp-lockup-light.svg" width="112" alt="AASP">
 </picture>
 
-# AASP · Agent as an App
+# Agent as an App
 
-**Build agent applications that people can observe, interact with, and take over.**
+**AASP** (Agent Application Specification) lets you and an agent work in the same app. Inspect a suggestion, change the record yourself and see what the app actually saved.
 
-[简体中文](README.zh-CN.md) · Public Preview v0.1.0
+**[Public Preview v0.1.0](https://github.com/aasp-project/aasp/releases/tag/preview-0.1.0)** · [npm](https://www.npmjs.com/package/@aasp/application) · [简体中文](https://github.com/aasp-project/.github/blob/main/profile/README.zh-CN.md)
 
-**AASP** (Agent Application Specification) is an open specification for people and agents to work in the same running application. You can inspect a proposed change, decide what to keep and check what the application saved.
+**Build**　[Specification](https://github.com/aasp-project/aasp) · [TypeScript SDK](https://github.com/aasp-project/aasp-sdk-typescript) · [Host](https://github.com/aasp-project/aasp-host)
 
-[Preview files](https://github.com/aasp-project/aasp/releases/tag/preview-0.1.0) · [Read the specification](https://github.com/aasp-project/aasp) · [Build a first app](https://github.com/aasp-project/aasp-sdk-typescript)
+**Explore**　[Todo](https://github.com/aasp-project/aasp-todo) · [Research](https://github.com/aasp-project/aasp-research-workspace) · [Conformance](https://github.com/aasp-project/aasp-conformance)
 
-![You keep Tuesday. The agent suggests Wednesday. Both see the same task, still due Tuesday.](brand/shared.svg)
+## Which date wins?
 
-> When available, choose `AASP-Public-Preview-0.1.0.zip` under release assets. Verify its SHA-256 before extracting. GitHub’s automatic source ZIP omits the assembled kit.
+The agent suggests Wednesday. Keep Tuesday in the demo, then try the old suggestion. The application rejects it and keeps your edit.
 
-## What does taking over look like?
+![The same task before and after a human edit](brand/shared.svg)
 
-Your deadline is Tuesday. The agent suggests Wednesday. You keep Tuesday and finish the edit yourself. The agent can read the saved result the next time it checks the task. Taking over means the app lets you continue the work within your permissions. Stopping a conversation does not undo an action that already completed.
+Download the [main ZIP](https://github.com/aasp-project/aasp/releases/download/preview-0.1.0/AASP-Public-Preview-0.1.0.zip), check its [SHA-256](https://github.com/aasp-project/aasp/releases/download/preview-0.1.0/SHA256SUMS) and open `TRY.html` after extraction. No API key required. The automatic GitHub source ZIP omits the demo.
 
-[Follow the change in Todo](https://github.com/aasp-project/aasp/blob/main/docs/tour.md)
+## Explore the examples
 
-With the verified main ZIP, open `TRY.html` locally. Save Tuesday, submit the old proposal and watch it fail. Then approve a fresh edit and deliberately lose the reply. Can you prove the date changed without sending it twice?
-
-## Explore the repositories
-
-| Repository | Start here |
+| Example | What to check |
 |---|---|
-| [aasp](https://github.com/aasp-project/aasp) | Read Core and the profiles |
-| [aasp-sdk-typescript](https://github.com/aasp-project/aasp-sdk-typescript) | Build a switch or attach a client |
-| [aasp-host](https://github.com/aasp-project/aasp-host) | Run the local applications |
-| [aasp-dsh](https://github.com/aasp-project/aasp-dsh) | Integrate with DSH Web |
-| [aasp-todo](https://github.com/aasp-project/aasp-todo) | Check a conflicting edit |
-| [aasp-research-workspace](https://github.com/aasp-project/aasp-research-workspace) | Verify a citation |
-| [aasp-conformance](https://github.com/aasp-project/aasp-conformance) | Test an implementation |
+| [Todo](https://github.com/aasp-project/aasp-todo) | Change a due date while a suggestion awaits approval. Which date survives? |
+| [Research Workspace](https://github.com/aasp-project/aasp-research-workspace) | Revise the pilot count from 12 to 14. Recheck the old citation before approving the new report. |
+| [FrameInk](https://github.com/aasp-project/aasp/releases/tag/preview-0.1.0) | Replay a source quote at 00:04. Use the optional paired macOS source ZIP with the main ZIP. |
 
-Use the verified main ZIP for the offline demo. A source checkout omits the assembled kit. Try the SDK Counter with one attached view. For a second view, open the SDK lab in the main ZIP. For the optional FrameInk sample, pair `AASP-FrameInk-Source-0.1.0.zip` with that main ZIP and compare the excerpt with its source at 00:04.
+## Build your first app
 
-[Feedback](https://github.com/aasp-project/aasp/blob/main/docs/feedback.md)
+```sh
+npm install @aasp/application@preview @aasp/client@preview @aasp/memory-host@preview
+```
+
+Run the [SDK quick start](https://github.com/aasp-project/aasp-sdk-typescript/blob/main/README.md) to flip a switch and read back `true`. Both `preview` and `latest` currently install preview builds.
+
+[Specification guide](https://github.com/aasp-project/aasp/blob/main/README.md) · [DSH Web](https://github.com/aasp-project/aasp-dsh) · [Feedback](https://github.com/aasp-project/aasp/blob/main/docs/feedback.md)
+
+
+Code · [MIT](https://github.com/aasp-project/aasp/blob/main/LICENSES/MIT.txt)　Documentation · [CC BY 4.0](https://github.com/aasp-project/aasp/blob/main/LICENSES/CC-BY-4.0.txt)
